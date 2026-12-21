@@ -11,11 +11,11 @@ viewable (MUST)."**
 | 1 | Team of 4-6 members (including leader) | ⚠️ 3 listed | Add the remaining member(s) to the team and README |
 | 2 | Use the exact email registered for the course | ⏳ | Team leader confirms before registering |
 | 3 | Any idea (healthcare, business, education, ...) | ✅ | Healthcare - MedGuide AI symptom triage |
-| 4 | Submission link (deployment / app / Streamlit link) | ⏳ | Deploy to Streamlit Community Cloud, paste URL here: `______` |
-| 5 | Code link (GitHub or similar) | ✅ local / ⏳ public | Push this repo and make it **public**: `______` |
+| 4 | Submission link (deployment / app / Streamlit link) | ✅ | https://medguide-ai-5cdka2cvsunrirfkkaxlxb.streamlit.app/ |
+| 5 | Code link (GitHub or similar) | ✅ | https://github.com/malaika4803438-coder/MedGuide-AI (public) |
 | 6 | Presentation slides link (with all team members) | ⏳ | Build slides from [PRESENTATION.md](PRESENTATION.md), upload to Google Slides, paste link: `______` |
-| 7 | PRD document link (Problem, Financial Details, Requirements, Tools & Technologies, Scope) | ✅ | [PRD.md](PRD.md) - upload to Google Docs and paste link: `______` |
-| 8 | Presentation video link (4-5 min, English or Urdu) | ⏳ | Record with the script in [PRESENTATION.md](PRESENTATION.md), upload to YouTube/Drive as **public**, paste link: `______` |
+| 7 | PRD document link (Problem, Financial Details, Requirements, Tools & Technologies, Scope) | ✅ | [PRD.md](PRD.md) in the repo - upload to Google Docs if a link is required: `______` |
+| 8 | Presentation video link (4-5 min, English or Urdu) | ⚠️ access | https://drive.google.com/file/d/1HqwSnUqyZKUznRVv89_0eQbtf5aJhWNO/view?usp=sharing - currently asks for sign-in; set sharing to "Anyone with the link" or upload to YouTube |
 
 Legend: ✅ done · ⏳ pending · ⚠️ needs attention
 

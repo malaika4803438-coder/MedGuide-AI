@@ -170,11 +170,11 @@ The full 4-5 minute video script is in [PRESENTATION.md](PRESENTATION.md).
 
 | Deliverable | Where |
 | --- | --- |
-| App / deployment link | Streamlit Community Cloud URL (add after deploy) |
-| Code link | This GitHub repository |
+| App / deployment link | https://medguide-ai-5cdka2cvsunrirfkkaxlxb.streamlit.app/ |
+| Code link | https://github.com/malaika4803438-coder/MedGuide-AI |
 | Presentation slides | [PRESENTATION.md](PRESENTATION.md) (export to slides) |
 | PRD document | [PRD.md](PRD.md) |
-| Presentation video | Record 4-5 min following [PRESENTATION.md](PRESENTATION.md) |
+| Presentation video | https://drive.google.com/file/d/1HqwSnUqyZKUznRVv89_0eQbtf5aJhWNO/view?usp=sharing |
 
 See [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) for the full checklist.
 
