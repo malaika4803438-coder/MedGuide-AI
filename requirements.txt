@@ -1,2 +1,2 @@
-streamlit
-google-generativeai
+streamlit>=1.36,<2
+groq>=0.11
